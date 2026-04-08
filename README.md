@@ -4,11 +4,16 @@ A lightweight, transparent, and battle-tested Python library for removing or mas
 
 Used in production by [PnP Tax](https://pnp.tax) to protect user privacy.
 
-## Quick Start
+## Installation
 
 ```bash
-pip install pytest  # for testing only — no dependencies needed for the library
+git clone https://github.com/YerboyMike/financial-pii-sanitizer.git
+cd financial-pii-sanitizer
 ```
+
+No dependencies required — just Python 3.8+.
+
+## Quick Start
 
 ```python
 from pii_sanitizer import sanitize_description, sanitize_text, mask_personal_name
