@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "financial-pii-sanitizer"
+version = "0.1.0"
+description = "Lightweight Python library for stripping and masking PII from bank statements and financial documents."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+    {name = "YerboyMike / PnP Tax", email = "info@pnp.tax"},
+]
+keywords = ["pii", "privacy", "fintech", "bank-statements", "sanitizer", "data-protection", "regex"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Financial and Insurance Industry",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security",
+    "Topic :: Office/Business :: Financial",
+    "Topic :: Text Processing :: Filters",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://pnp.tax"
+Repository = "https://github.com/YerboyMike/financial-pii-sanitizer"
+Issues = "https://github.com/YerboyMike/financial-pii-sanitizer/issues"
+
+[tool.setuptools]
+py-modules = ["pii_sanitizer"]

@@ -7,11 +7,18 @@ Used in production by [PnP Tax](https://pnp.tax) to protect user privacy.
 ## Installation
 
 ```bash
-git clone https://github.com/YerboyMike/financial-pii-sanitizer.git
-cd financial-pii-sanitizer
+pip install financial-pii-sanitizer
 ```
 
-No dependencies required — just Python 3.8+.
+Or install from source:
+
+```bash
+git clone https://github.com/YerboyMike/financial-pii-sanitizer.git
+cd financial-pii-sanitizer
+pip install .
+```
+
+Requires Python 3.9+. Zero dependencies.
 
 ## Quick Start
 
