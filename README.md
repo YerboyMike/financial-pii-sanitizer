@@ -30,7 +30,26 @@ sanitize_text("Account Holder: John Smith\nAccount: 1234567890\nSSN: 123-45-6789
 # → "Account Holder: [REDACTED]\nAccount: ****7890\nSSN: ***-**-****"
 ```
 
-## What Happens When You Upload a Document
+## How Upload & PII Sanitization Works
+
+```mermaid
+flowchart TD
+    A[1. You upload<br>bank statement PDF/CSV] 
+    --> B[2. File loaded into memory only]
+    --> C[3. Instant PII Sanitization]
+    
+    C --> D[Strip: Name, Full Account #, Address, SSN, Routing]
+    C --> E[Mask: Zelle/Venmo/Check payees<br>John Smith → J**n S**h]
+    
+    D & E --> F[4. Only cleaned/sanitized data continues]
+    
+    F --> G[5. Processing & Categorization<br>Claude AI + Smart Labeler]
+    G --> H[6. Generate final Excel]
+    H --> I[7. You download sanitized Excel]
+    I --> J[Temp files automatically deleted]
+```
+
+### Step by Step
 
 When a user uploads a bank statement to a service using this sanitizer:
 
